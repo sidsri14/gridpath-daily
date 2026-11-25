@@ -1,0 +1,17 @@
+{
+  "name": "gridpath-daily",
+  "version": "1.0.0",
+  "description": "Daily path-connection logic puzzle for Reddit Devvit Game of the Day 2026",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/run-tests.js"
+  },
+  "keywords": ["reddit", "devvit", "daily-game", "puzzle", "hackathon"],
+  "author": "Siddharth Srivastava",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}

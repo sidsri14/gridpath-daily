@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GridPath Daily — Reddit Game of the Day</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header class="game-header">
+      <div class="brand">
+        <span class="reddit-icon">🔴</span>
+        <h1>GridPath <span>Daily</span></h1>
+      </div>
+      <div class="header-actions">
+        <button id="helpBtn" class="icon-btn" title="How to play">❓</button>
+        <button id="statsBtn" class="icon-btn" title="Stats">📊</button>
+      </div>
+    </header>
+
+    <div class="info-bar">
+      <div class="info-item">
+        <span class="info-label">DATE</span>
+        <span id="puzzleDate" class="info-val">--</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">MOVES</span>
+        <span id="moveCount" class="info-val">0</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">TIMER</span>
+        <span id="gameTimer" class="info-val">00:00</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">STREAK</span>
+        <span id="streakCount" class="info-val">0 🔥</span>
+      </div>
+    </div>
+
+    <main class="board-wrapper">
+      <div id="gridBoard" class="grid-board"></div>
+    </main>
+
+    <div class="controls-bar">
+      <button id="undoBtn" class="btn secondary-btn">↩ Undo</button>
+      <button id="resetBtn" class="btn secondary-btn">↺ Reset</button>
+      <button id="shareBtn" class="btn primary-btn" disabled>Share to Reddit</button>
+    </div>
+
+    <!-- Win Modal -->
+    <div id="winModal" class="modal hidden">
+      <div class="modal-content">
+        <h2>🎉 Solved!</h2>
+        <p id="winSummary">You solved today's GridPath puzzle!</p>
+        <div class="share-preview">
+          <pre id="sharePreviewText"></pre>
+        </div>
+        <div class="modal-actions">
+          <button id="copyShareBtn" class="btn primary-btn">📋 Copy Reddit Spoiler</button>
+          <button id="closeModalBtn" class="btn secondary-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
